@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сканер маркировки 1С</string>
+    <string name="settings">Настройки</string>
+    <string name="hint_no_session">Наведите камеру на QR-код в окне «Подключение телефона» в 1С</string>
+    <string name="hint_no_settings">Сначала укажите адрес HTTP-сервиса 1С, логин и пароль в настройках</string>
+    <string name="camera_denied">Без доступа к камере сканирование невозможно</string>
+    <string name="end_session">Отключиться</string>
+    <string name="torch">Фонарик</string>
+    <string name="url_label">Адрес HTTP-сервиса 1С</string>
+    <string name="url_hint">https://srv-1c.local/erp/hs/mscan</string>
+    <string name="login_label">Пользователь 1С (технический)</string>
+    <string name="password_label">Пароль</string>
+    <string name="password_keep">оставьте пустым, чтобы не менять</string>
+    <string name="sound_label">Звук при сканировании</string>
+    <string name="check">Проверить связь</string>
+    <string name="save">Сохранить</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Сетевая безопасность.
+  По умолчанию: только HTTPS; доверяем системным сертификатам и сертификатам,
+  установленным пользователем (так работает корпоративный/самоподписанный сертификат
+  вашего веб-сервера 1С, если установить его на телефон).
+
+  Строже (рекомендуется): положите сертификат вашего центра сертификации в
+  app/src/main/res/raw/company_ca.crt и замените блок base-config на:
+
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="@raw/company_ca" />
+        </trust-anchors>
+    </base-config>
+
+  Если публикация 1С доступна только по HTTP (без TLS) — разрешите незашифрованный
+  трафик ТОЛЬКО для адреса сервера 1С, раскомментировав блок domain-config ниже
+  и указав свой адрес. Пароль технического пользователя тогда идёт по Wi-Fi открыто.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+
+    <!--
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">192.168.1.10</domain>
+    </domain-config>
+    -->
+</network-security-config>

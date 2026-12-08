@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Простая иконка: тёмный квадрат с узором, напоминающим DataMatrix -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#1565C0" android:pathData="M4,4h40v40h-40z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,10h3v28h-3z M10,35h28v3h-28z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M16,10h3v3h-3z M22,10h3v3h-3z M28,10h3v3h-3z M34,10h3v3h-3z M35,16h3v3h-3z M35,28h3v3h-3z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M17,17h5v5h-5z M25,19h4v4h-4z M18,26h4v6h-4z M26,27h6v4h-6z M30,20h3v4h-3z" />
+</vector>
